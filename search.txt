@@ -1,0 +1,47 @@
+What response formats are supported, such as JSON, CSV, or XML?
+Do you provide stable physician IDs that remain unchanged across updates?
+
+Updates and synchronization
+
+Are updates delivered as full datasets or only changed records?
+Can deleted, inactive, retired, or relocated physicians be identified?
+Is there a timestamp such as last_updated or last_verified for every record?
+
+Legal and usage rights
+
+Are we allowed to permanently store the data in our internal database?
+Can we enrich, normalize, classify, and combine it with data from other vendors?
+Can the data be used for doctor recommendation, matching, ranking, or search?
+Are physician photos, ratings, reviews, and biographies licensed for display?
+Is attribution to the vendor required?
+What happens to stored data if the agreement ends?
+Are there restrictions on using the data to train AI or recommendation models?
+
+Compliance and security
+
+Does the integration involve PHI or patient-level data?
+Is the vendor HIPAA compliant, and can they sign a BAA if required?
+What security certifications do they have, such as SOC 2?
+What are their data retention, privacy, and breach-notification policies?
+
+Support and commercial terms
+
+Is technical integration support included?
+What uptime SLA and support response times are provided?
+Are there implementation fees, minimum commitments, or overage charges?
+Can they provide a sample dataset or limited pilot before signing a full agreement?
+Can pricing increase based on API calls, stored records, users, or application traffic?
+Sabse important questions
+
+Call short ho to ye questions priority par puchna:
+
+Can we store and display the data in a patient-facing recommendation application?
+Can we rank or match physicians based on procedure experience, location, and insurance?
+What physician fields and unique identifiers, especially NPI, are available?
+What is the source, accuracy, coverage, and refresh frequency of the data?
+Is access available through API, bulk export, or both?
+Can we receive a sample dataset and API documentation?
+What are the licensing restrictions, pricing model, and pilot options?
+Can we combine and enrich this data with other sources?
+
+Existing list + ye additions ke baad vendor capability, technical integration, licensing, and commercial feasibility clearly evaluate ho jayegi.v
